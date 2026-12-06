@@ -1,0 +1,3 @@
+# 신화 공방전 app-ads.txt
+# 광고 네트워크(예: AdMob)를 붙이면 아래 줄의 pub-0000000000000000을 AdMob 게시자 ID로 바꾸고 맨 앞 '#'를 지우세요.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
